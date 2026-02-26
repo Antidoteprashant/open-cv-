@@ -1,0 +1,33 @@
+# ═══════════════════════════════════════════════════════════
+#  Computer Vision Projects Suite – Python Dependencies
+# ═══════════════════════════════════════════════════════════
+#
+#  Install everything at once:
+#      pip install -r requirements.txt
+#
+#  Note on face_recognition (Project 7):
+#      Requires dlib which needs cmake & a C++ compiler.
+#      macOS:   brew install cmake  →  pip install dlib face_recognition
+#      Windows: Install Visual Studio Build Tools first.
+#      Or skip Project 7 and everything else still works.
+#
+#  Note on mediapipe (Project 4):
+#      pip install mediapipe
+# ═══════════════════════════════════════════════════════════
+
+# Core – required by ALL projects
+opencv-python>=4.8.0
+
+# Numerical computing (used by projects 3, 4, 6, 8, 9)
+numpy>=1.24.0
+
+# Serial communication – Project 8 (Arduino servo)
+pyserial>=3.5
+
+# Hand landmark detection – Project 4 (Virtual Painter)
+mediapipe>=0.10.0
+
+# Face recognition – Project 7 (Attendance System)
+#   Uncomment after installing cmake + dlib:
+# dlib>=19.24.0
+# face_recognition>=1.3.0
