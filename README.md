@@ -1,4 +1,4 @@
-# 🎯 Computer Vision Projects Suite
+# [CV] Computer Vision Projects Suite
 
 9 real-time Python & OpenCV computer vision projects – from face detection to
 QR scanning. Each project lives in its own sub-folder and can be run
@@ -6,7 +6,7 @@ independently.
 
 ---
 
-## 📁 Folder Structure
+## [/] Folder Structure
 
 ```
 face traking/
@@ -49,7 +49,7 @@ face traking/
 
 ---
 
-## ⚙️ Installation
+## [~] Installation
 
 ```bash
 # 1. Navigate to the project root
@@ -68,7 +68,7 @@ pip install dlib face_recognition
 
 ---
 
-## ▶️ Running Each Project
+## [>] Running Each Project
 
 | # | Project | Command |
 |---|---------|---------|
@@ -84,7 +84,7 @@ pip install dlib face_recognition
 
 ---
 
-## 🕹️ Controls Summary
+## [*] Controls Summary
 
 | Project | Key | Action |
 |---------|-----|--------|
@@ -92,12 +92,12 @@ pip install dlib face_recognition
 | 5 – Face Blur | `b` | Toggle blur ON/OFF |
 | 6 – Cartoon | `s` | Save screenshot |
 | 4 – Painter | `c` | Clear canvas |
-| 4 – Painter | ✊ Fist | Clear canvas (gesture) |
-| 4 – Painter | 🤏 Pinch | Select colour from palette |
+| 4 – Painter | [Fist] | Clear canvas (gesture) |
+| 4 – Painter | [Pinch] | Select colour from palette |
 
 ---
 
-## 📦 Dependency Matrix
+## [#] Dependency Matrix
 
 | Library | Projects |
 |---------|----------|
@@ -109,7 +109,7 @@ pip install dlib face_recognition
 
 ---
 
-## 📝 Project Notes
+## [i] Project Notes
 
 ### Project 7 – Attendance System
 - Place one clear face photo per person inside `known_faces/`
